@@ -44,6 +44,8 @@ export default function HeroSection() {
                 onError={() => setBgError(true)}
                 className="w-full h-full object-cover object-center sm:object-top transition-transform duration-700 hover:scale-105"
                 referrerPolicy="no-referrer"
+                fetchPriority="high"
+                loading="eager"
               />
             ) : (
               <div className="absolute inset-0 bg-gradient-to-tr from-brand-navy-dark via-brand-navy-medium to-[#023D6D] flex flex-col items-center justify-center p-6 text-center">

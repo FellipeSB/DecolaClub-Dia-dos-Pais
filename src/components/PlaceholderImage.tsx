@@ -40,6 +40,8 @@ export default function PlaceholderImage({
           referrerPolicy="no-referrer"
           onError={() => setHasError(true)}
           className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+          loading="lazy"
+          decoding="async"
         />
       ) : (
         <div className={`absolute inset-0 flex flex-col justify-between bg-radial ${bgGradientClass} p-6`}>
