@@ -10,6 +10,7 @@ import OfferSection from "./components/OfferSection";
 import SupportSection from "./components/SupportSection";
 import FaqSection from "./components/FaqSection";
 import Footer from "./components/Footer";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
@@ -34,6 +35,9 @@ export default function App() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Vercel Analytics */}
+      <Analytics />
     </div>
   );
 }
