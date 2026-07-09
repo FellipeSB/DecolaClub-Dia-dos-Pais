@@ -1,0 +1,6 @@
+{
+  "name": "Decola Club - Dia dos Pais 2026",
+  "description": "Página de vendas premium, responsiva e focada em conversão para o Decola Club - Edição Especial Dia dos Pais 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
